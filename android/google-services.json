@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828358329623",
+    "project_id": "remotenotificationsystem",
+    "storage_bucket": "remotenotificationsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828358329623:android:4cec1ad9f105bc5d54e352",
+        "android_client_info": {
+          "package_name": "com.example.mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH1m4YXm87Ne1VOuHzWwr70Afx2WhA79M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
